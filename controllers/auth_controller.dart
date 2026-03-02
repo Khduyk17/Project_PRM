@@ -4,7 +4,7 @@ import '../../models/user_model.dart';
 class AuthController extends ChangeNotifier {
   UserModel? _currentUser;
   bool _isLoading = false;
-
+// add new test
   UserModel? get currentUser => _currentUser;
   bool get isLoading => _isLoading;
   bool get isAuthenticated => _currentUser != null;
