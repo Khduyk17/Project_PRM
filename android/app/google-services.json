@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "983919762614",
+    "project_id": "prm393-project-sp26",
+    "storage_bucket": "prm393-project-sp26.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:983919762614:android:926e7583aa72eeced91a17",
+        "android_client_info": {
+          "package_name": "com.example.online_shop"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAozH6KvFqK9HbsUtngFnjAUyNRypEuCJ0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
